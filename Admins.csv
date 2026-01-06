@@ -1,0 +1,5 @@
+"Role","DisplayName","Mail","UserPrincipalName","BusinessPhones"
+"Global Administrator","System Administrator","admin@MngEnvMCAP884476.onmicrosoft.com","admin@MngEnvMCAP884476.onmicrosoft.com","['425-555-0100']"
+"Global Administrator","Microsoft Service Account","","ms-serviceaccount@MngEnvMCAP884476.OnMicrosoft.com","[]"
+"Global Administrator","Mark Dennington","","maden@MngEnvMCAP884476.onmicrosoft.com","[]"
+"Fabric Administrator","Mark Dennington","","maden@MngEnvMCAP884476.onmicrosoft.com","[]"

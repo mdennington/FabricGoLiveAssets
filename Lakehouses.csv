@@ -1,0 +1,8 @@
+"Id","Name","Type","Description","ConfiguredBy","ModifiedBy","CreatedDate","LastUpdatedDate","SensitivityLabel","DatasourceUsages","Endorsement","CertifiedBy","WorkspaceId"
+"752e0b88-5c86-4d94-b5ee-44ec26ea392e","DataflowsStagingLakehouse","","","","admin@MngEnvMCAP884476.onmicrosoft.com","2024-09-26T12:11:58.5967022","2024-09-26T12:12:16.6906799","","","","","85cf8bdd-bcb4-4b89-8015-4d0d224498b1"
+"755bb0c1-b2de-4d84-b3cf-03cf098f6854","aiskills","","","","admin@MngEnvMCAP884476.onmicrosoft.com","2024-10-01T14:19:21.2145316","2024-10-01T14:19:38.5741716","","","","","7cdfc402-2b43-4eb2-bb6f-6d4dfd4e7071"
+"29c90af7-f39b-47dc-9421-efb6e61f8097","CLEO","","","","admin@MngEnvMCAP884476.onmicrosoft.com","2024-10-03T09:17:14.5579586","2024-10-03T09:17:27.5739925","","","","","114733be-ee48-4cb1-b1b1-333bd5b294fb"
+"bb172328-3d14-492f-873e-e21076a0b24b","DataflowsStagingLakehouse","","","","admin@MngEnvMCAP884476.onmicrosoft.com","2024-10-03T09:16:18.7762925","2024-10-03T09:16:35.6203047","","","","","114733be-ee48-4cb1-b1b1-333bd5b294fb"
+"ae215b8d-e66f-4057-9291-9ab89a4db79c","DataflowsStagingLakehouse1","","","","admin@MngEnvMCAP884476.onmicrosoft.com","2024-10-03T09:24:56.12798","2024-10-03T09:25:10.2219108","","","","","114733be-ee48-4cb1-b1b1-333bd5b294fb"
+"c5e4af2a-957d-4a11-aaad-d786787684f4","LH","","","","admin@MngEnvMCAP884476.onmicrosoft.com","2025-11-26T15:14:11.412539","2025-11-26T15:14:17.8968434","","","","","e3fa12ef-7ae7-4e20-a70a-752fc8433cc2"
+"77012945-f7d7-46da-9ef8-c9e1168f6495","LH","","","","admin@MngEnvMCAP884476.onmicrosoft.com","2025-11-26T15:18:18.3174703","2025-11-26T15:18:32.2104924","","","","","29be7dde-20c8-4532-9e80-15dd1b9dff5b"

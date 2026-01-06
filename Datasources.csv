@@ -1,0 +1,6 @@
+"DatasourceType","ConnectionDetails","GatewayId","DatasourceId"
+"Sql","{'server': 'x6eps4xrq2xudenlfv6naeo3i4-p55tpf3zgsfefmd74texuyh4hm.msit-datawarehouse.fabric.microsoft.com', 'database': 'CLEO'}","99564f7c-4378-492c-ad44-808e65e9db2e","8db80a62-4bbf-4c6f-a022-ec9ccbfb6842"
+"File","{'path': 'C:\\Users\\lsreedhar\\Resources\\ResellerSalesTargets.csv'}","99564f7c-4378-492c-ad44-808e65e9db2e","adf47c7d-d9b7-4a0f-9e35-5b2269ffceb8"
+"File","{'path': 'C:\\Users\\lsreedhar\\Resources\\ColorFormats.csv'}","99564f7c-4378-492c-ad44-808e65e9db2e","cf380aca-f2ba-4977-ab42-040fa1705b49"
+"Sql","{'server': '.', 'database': 'AdventureWorksDW2020'}","99564f7c-4378-492c-ad44-808e65e9db2e","ea4df405-3f10-433c-ad3f-33c849eb721b"
+"Extension","{'extensionDataSourceKind': 'CapacityMetricsCES', 'extensionDataSourcePath': 'CapacityMetricsCES'}","99564f7c-4378-492c-ad44-808e65e9db2e","8bb89664-5632-47d6-bd80-77a51af3b240"

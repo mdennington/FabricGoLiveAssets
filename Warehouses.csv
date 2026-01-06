@@ -1,0 +1,4 @@
+"Id","Name","Type","Description","ConfiguredBy","ModifiedBy","ModifiedDateTime","SensitivityLabel","DatasourceUsages","Endorsement","CertifiedBy","WorkspaceId"
+"ed79d767-636d-4836-9b4d-acb7d6ee9db1","DataflowsStagingWarehouse","","","admin@MngEnvMCAP884476.onmicrosoft.com","admin@MngEnvMCAP884476.onmicrosoft.com","2024-09-26T12:12:17.517","","","","","85cf8bdd-bcb4-4b89-8015-4d0d224498b1"
+"0a28a740-e053-47cb-b183-b88bf5ec85ef","DataflowsStagingWarehouse1","","","admin@MngEnvMCAP884476.onmicrosoft.com","admin@MngEnvMCAP884476.onmicrosoft.com","2024-10-03T09:25:10.133","","","","","114733be-ee48-4cb1-b1b1-333bd5b294fb"
+"1c220353-a1f4-490d-b637-268fd2209be5","DataflowsStagingWarehouse","","","admin@MngEnvMCAP884476.onmicrosoft.com","admin@MngEnvMCAP884476.onmicrosoft.com","2025-11-26T13:22:52.4563378","","","","","114733be-ee48-4cb1-b1b1-333bd5b294fb"

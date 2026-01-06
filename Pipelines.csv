@@ -1,0 +1,7 @@
+"Id","Name","State","Description","ConfiguredBy","ModifiedBy","ModifiedDateTime","SensitivityLabel","Endorsement","CertifiedBy","WorkspaceId"
+"a1a2d4b3-af8b-4c3d-a4fd-a58bf9abb9d8","CLEO Pipeline Logic Import","Active","","","admin@MngEnvMCAP884476.onmicrosoft.com","","","","","114733be-ee48-4cb1-b1b1-333bd5b294fb"
+"856be08a-fd72-4899-8526-7e76121dd3e3","CLEO Pipeline Rolls Import","Active","","","admin@MngEnvMCAP884476.onmicrosoft.com","","","","","114733be-ee48-4cb1-b1b1-333bd5b294fb"
+"3c480e00-b3db-4be9-a39f-4ab6472b2659","Filter Rolls","Active","","","admin@MngEnvMCAP884476.onmicrosoft.com","","","","","114733be-ee48-4cb1-b1b1-333bd5b294fb"
+"7e48dafd-430b-4efa-9dd6-fdb81dc99da4","Full Refresh","Active","","","admin@MngEnvMCAP884476.onmicrosoft.com","","","","","114733be-ee48-4cb1-b1b1-333bd5b294fb"
+"7ff95f36-e971-4506-bf25-01a8f89ca44d","Logic Refresh","Active","","","admin@MngEnvMCAP884476.onmicrosoft.com","","","","","114733be-ee48-4cb1-b1b1-333bd5b294fb"
+"097815e9-812b-4fe9-a842-400d50f33d30","Merge Rolls and Logic","Active","","","admin@MngEnvMCAP884476.onmicrosoft.com","","","","","114733be-ee48-4cb1-b1b1-333bd5b294fb"

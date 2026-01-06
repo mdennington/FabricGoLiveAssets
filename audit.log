@@ -1,0 +1,83 @@
+[13:40:07] Starting audit 20260106.134007. Package version: 1.23
+[13:40:07] Environment: None
+[13:40:07] Flags: 
+[13:40:07] Auth: Interactive
+[13:40:07] Connecting to the tenant.
+[13:40:13] Running collectors.
+[13:40:13] Running collector: Inventory.
+[13:40:17] Inventory items collected (0%): 1 Dashboards, 0 Dataflows, 0 Datamarts, 5 Datasources, 0 Eventhouses, 0 Explorations, 10 ItemUsers, 7 Lakehouses, 0 MLModels, 12 SemanticModels, 32 Notebooks, 6 Pipelines, 5 Reports, 3 Warehouses, 9 WorkspaceUsers, 8 Workspaces
+[13:40:17] Running collector: Users.
+[13:40:18] Users items collected: 3 Users, 3 UserLicenses
+[13:40:18] Running collector: Capacity Metrics.
+[13:40:26] Collection failed for collector Capacity Metrics.
+[13:40:26] Running collector: Capacity Storage.
+[13:40:31] Reading capacity 3C6E7DD9-6257-4E40-A08E-EC3E647229CC metrics set containing 31 keys
+[13:40:34] Capacity Storage items collected: 156 CapacityStorage
+[13:40:34] Running collector: Capacity Memory.
+[13:40:35] Collection failed for collector Capacity Memory.
+[13:40:35] Running collector: Capacity Utilization.
+[13:40:40] Collection failed for collector Capacity Utilization.
+[13:40:40] Running collector: TenantSettings.
+[13:40:40] TenantSettings items collected: 159 TenantSettings
+[13:40:40] Running collector: Capacities.
+[13:40:42] Capacities items collected: 2 Capacities
+[13:40:42] Running collector: Gateways.
+[13:40:43] Gateways items collected: 0 Gateways
+[13:40:43] Running collector: Embed Codes.
+[13:40:44] Embed Codes items collected: 0 EmbedCodes
+[13:40:44] Running collector: Tenant.
+[13:40:44] Tenant items collected: 1 Tenant
+[13:40:45] Running collector: Refreshables.
+[13:40:45] Refreshables items collected: 0 Refreshables
+[13:40:45] Running collector: OrgLicenses.
+[13:40:46] OrgLicenses items collected: 2 OrgLicenses
+[13:40:46] Running collector: Domains.
+[13:40:46] Domains items collected: 0 Domains
+[13:40:46] Running collector: Admins.
+[13:40:47] Admins items collected: 3 Admins
+[13:40:48] Admins items collected: 1 Admins
+[13:40:48] Collector Labels is missing required information: Purview Hub semantic model ID
+[13:40:48] Running collector: Deployment Pipelines.
+[13:40:49] Deployment Pipelines items collected: 0 DeploymentPipelines
+[13:40:49] Running collector: ServicePlans.
+[13:40:50] ServicePlans items collected: 5825 ServicePlans
+[13:40:50] Running collector: OrgSkus.
+[13:40:51] OrgSkus items collected: 6 OrgSkus
+[13:40:51] Running collector: SKUs.
+[13:40:51] SKUs items collected: 29 SKUs
+[13:40:51] Running collector: Gateway Versions.
+[13:41:01] Gateway Versions items collected: 1 GatewayLatestVersion
+[13:41:01] Running collector: WidelySharedArtifactsLinks.
+[13:41:02] WidelySharedArtifactsLinks items collected: 0 WidelySharedArtifactsLinks
+[13:41:02] Running collector: WidelySharedArtifactsPublishToWeb.
+[13:41:02] WidelySharedArtifactsPublishToWeb items collected: 0 WidelySharedArtifactsPublishToWeb
+[13:41:02] Running collector: Activity Log.
+[13:41:03] Activity Log batch 2025-12-10-00 items collected (4%): 13 ActivityLog
+[13:41:07] Activity Log batch 2025-12-11-00 items collected (7%): 17 ActivityLog
+[13:41:08] Activity Log batch 2025-12-12-00 items collected (11%): 0 ActivityLog
+[13:41:08] Activity Log batch 2025-12-13-00 items collected (14%): 0 ActivityLog
+[13:41:12] Activity Log batch 2025-12-14-00 items collected (18%): 0 ActivityLog
+[13:41:12] Activity Log batch 2025-12-15-00 items collected (21%): 0 ActivityLog
+[13:41:13] Activity Log batch 2025-12-16-00 items collected (25%): 0 ActivityLog
+[13:41:13] Activity Log batch 2025-12-17-00 items collected (29%): 0 ActivityLog
+[13:41:14] Activity Log batch 2025-12-18-00 items collected (32%): 0 ActivityLog
+[13:41:15] Activity Log batch 2025-12-19-00 items collected (36%): 1 ActivityLog
+[13:41:15] Activity Log batch 2025-12-20-00 items collected (39%): 1 ActivityLog
+[13:41:16] Activity Log batch 2025-12-21-00 items collected (43%): 1 ActivityLog
+[13:41:16] Activity Log batch 2025-12-22-00 items collected (46%): 1 ActivityLog
+[13:41:17] Activity Log batch 2025-12-23-00 items collected (50%): 1 ActivityLog
+[13:41:17] Activity Log batch 2025-12-24-00 items collected (54%): 1 ActivityLog
+[13:41:18] Activity Log batch 2025-12-25-00 items collected (57%): 1 ActivityLog
+[13:41:19] Activity Log batch 2025-12-26-00 items collected (61%): 1 ActivityLog
+[13:41:21] Activity Log batch 2025-12-27-00 items collected (64%): 1 ActivityLog
+[13:41:22] Activity Log batch 2025-12-28-00 items collected (68%): 1 ActivityLog
+[13:41:23] Activity Log batch 2025-12-29-00 items collected (71%): 2 ActivityLog
+[13:41:23] Activity Log batch 2025-12-30-00 items collected (75%): 1 ActivityLog
+[13:41:24] Activity Log batch 2025-12-31-00 items collected (79%): 1 ActivityLog
+[13:41:24] Activity Log batch 2026-01-01-00 items collected (82%): 2 ActivityLog
+[13:41:25] Activity Log batch 2026-01-02-00 items collected (86%): 1 ActivityLog
+[13:41:25] Activity Log batch 2026-01-03-00 items collected (89%): 1 ActivityLog
+[13:41:26] Activity Log batch 2026-01-04-00 items collected (93%): 1 ActivityLog
+[13:41:27] Activity Log batch 2026-01-05-00 items collected (96%): 5 ActivityLog
+[13:41:27] Activity Log batch 2026-01-06-00 items collected (100%): 1 ActivityLog
+[13:41:27] Audit completed.
